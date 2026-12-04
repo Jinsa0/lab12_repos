@@ -4,7 +4,7 @@
 #include <fstream>
 #include <cstdio>
 #include <cstring>
-#include "../lab12_03/student_sort.cpp"
+#include "../lab12_03_B/student_sort.cpp"
 
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 using namespace std;

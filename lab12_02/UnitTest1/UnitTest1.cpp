@@ -4,7 +4,7 @@
 #include <fstream>
 #include <cstdio>
 #include <cstring>
-#include "../lab12_02/student_bin.cpp"
+#include "../lab12_02_B/student_bin.cpp"
 
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 using namespace std;

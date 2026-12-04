@@ -3,6 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="lab12_02/lab12_02.vcxproj" Id="12020001-0000-4000-8000-000000000001" />
+  <Project Path="lab12_02_B/lab12_02_B.vcxproj" Id="12020001-0000-4000-8000-000000000001" />
   <Project Path="UnitTest1/UnitTest1.vcxproj" Id="12020001-0000-4000-8000-000000000002" />
 </Solution>

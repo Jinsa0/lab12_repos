@@ -15,15 +15,15 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="student_sort.h">
+    <ClInclude Include="student_bin.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="student_sort.cpp">
+    <ClCompile Include="student_bin.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="lab12_03.cpp">
+    <ClCompile Include="lab12_02_B.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
