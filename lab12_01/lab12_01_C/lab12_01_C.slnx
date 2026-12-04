@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab12_01_C/lab12_01_C.vcxproj" Id="12010001-0000-4000-8000-000000000001" />
+  <Project Path="UnitTest1/UnitTest1.vcxproj" Id="12010001-0000-4000-8000-000000000002" />
+</Solution>
